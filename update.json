@@ -1,0 +1,22 @@
+{
+  "name": "tigr-bytesutil",
+  "description": "Read integers and convert byte buffers, text and hexadecimal.",
+  "latest": "v0.1.5",
+  "versions": {
+    "v0.1.5": {
+      "url": "https://github.com/conkiubebong/tigr-bytesutil/releases/download/v0.1.5/tigr-bytesutil-v0.1.5.zip",
+      "sha256": "307f612671b695999a4f07c7d5d340a50c3d83fc96d30544a4b76ad6c9c17e93",
+      "date": "2026-12-11",
+      "dependencies": {}
+    }
+  },
+  "imports": [
+    "byteints",
+    "hexcodec",
+    "strbytes"
+  ],
+  "verified_targets": [
+    "windows-x64",
+    "linux-x64"
+  ]
+}
